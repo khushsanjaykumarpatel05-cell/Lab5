@@ -1,0 +1,20 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.discussion-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+@media (max-width: 768px) {
+  .discussion-menu {
+    flex-direction: column;
+  }
+}

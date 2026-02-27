@@ -1,0 +1,16 @@
+{
+  "name": "lab5",
+  "version": "1.0.0",
+  "description": "Lab 5 Bootstrap Project",
+  "main": "index.js",
+  "scripts": {
+    "sass-build": "sass scss:css",
+    "sass-watch": "sass --watch scss:css"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^5.3.0",
+    "sass": "^1.70.0"
+  }
+}
